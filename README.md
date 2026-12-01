@@ -30,11 +30,11 @@ Os arquivos estão organizados de acordo com seu conteúdo e finalidade.
 
 ```text
 .
-├── Visao_Geral/
-│   ├── Atividades
-│   ├── Requisitos
-│   ├── Códigos
-│   ├── Projetos
-│   └── assets/
-│
-└── README.md
+├── Visao_Geral/  #  Atividades Realizadas ao Longo do Semestre
+│ 
+├──mesa-ja/  # Projeto Mesa-Já
+│    
+│   
+│   
+├── LICENSE.md  # Licença de Direitos Autorais
+└── README.md # Readme
