@@ -1,7 +1,8 @@
 # Mesa Já
 
 > **Participantes do Projeto:**
->![Link do Repositório: ](https://isabella-ss/Mesa-Ja)
+
+[Link do Repositório: ](https://isabella-ss/Mesa-Ja)
 
 > Isabella Saboia, Luis Eduardo
 
